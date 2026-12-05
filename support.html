@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Support Prasad Kundar's independent projects with a coffee, a pizza, or a UPI payment. Every little bit helps good things keep happening.">
+  <meta name="description" content="Support Prasad Kundar's independent projects with a coffee or a UPI payment. Every little bit helps good things keep happening.">
   <meta property="og:title" content="Support Kundarwork — A little help goes a long way">
-  <meta property="og:description" content="Support independent projects by Prasad Kundar with a coffee, pizza, or UPI payment.">
+  <meta property="og:description" content="Support independent projects by Prasad Kundar with a coffee or UPI payment.">
   <meta property="og:image" content="https://github.com/kundarwork-debug.png">
   <title>Support Kundarwork — Prasad Kundar</title>
   <link rel="icon" type="image/png" href="https://github.com/kundarwork-debug.png">
@@ -87,12 +87,11 @@
     h2.section-title { margin: 0 0 13px; font-size: clamp(34px,4.5vw,52px); line-height: 1.08; letter-spacing: -.065em; }
     .section-intro { margin: 0; color: var(--muted); font-size: 16px; }
     .panel[hidden] { display: none; }
-    .support-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .support-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; max-width: 760px; }
     .support-card { min-height: 320px; display: flex; flex-direction: column; align-items: flex-start; padding: 29px; border: 1px solid var(--line); border-radius: var(--radius); background: white; box-shadow: 0 7px 25px rgba(17,20,25,.035); transition: transform .25s var(--ease), box-shadow .25s, border-color .25s; }
     .support-card:hover { transform: translateY(-6px); border-color: #C8D9F1; box-shadow: var(--shadow); }
     .support-icon { width: 58px; height: 58px; display: grid; place-items: center; margin-bottom: 27px; border-radius: 18px; background: #EAF2FF; font-size: 27px; }
-    .support-card:nth-child(2) .support-icon { background: #FFF1E9; }
-    .support-card:nth-child(3) .support-icon { background: #EAF7F0; }
+    .support-card:nth-child(2) .support-icon { background: #EAF7F0; }
     .card-label { margin-bottom: 8px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
     .support-card h3 { margin: 0 0 10px; font-size: 22px; line-height: 1.2; letter-spacing: -.045em; }
     .support-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
@@ -151,8 +150,8 @@
     .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s var(--ease), transform .65s var(--ease); }
     .reveal.visible { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) { *,*:before,*:after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } .reveal { opacity: 1; transform: none; } }
-    @media (max-width: 850px) { .hero-grid { grid-template-columns: 1fr; gap: 22px; } .hero { padding-top: 75px; } .hero-art { min-height: 340px; } .support-grid { grid-template-columns: 1fr 1fr; } .support-card:last-child { grid-column: span 2; min-height: 260px; } .faq-layout { grid-template-columns: 1fr; gap: 28px; } }
-    @media (max-width: 600px) { .container { width: min(100% - 34px,1120px); } .topbar { height: 62px; } .brand { font-size: 15px; } .brand img { width: 32px; height: 32px; } .nav-actions { gap: 13px; font-size: 12px; } .nav-actions a:first-child { display: none; } .nav-cta { padding: 9px 13px; } .hero { padding: 65px 0 55px; } h1 { font-size: clamp(46px,13vw,65px); } .hero-copy { font-size: 16px; } .hero-actions { align-items: stretch; flex-direction: column; } .hero-actions .btn { width: 100%; } .hero-art { min-height: 295px; } .art-card { padding: 23px; } .art-glow { width: 260px; height: 260px; } .tabs-wrap { top: 62px; padding: 11px 12px; } .tab { min-width: 0; padding: 9px 19px; } .section { padding: 62px 0; } .support-grid,.impact-grid { grid-template-columns: 1fr; } .support-card,.support-card:last-child { grid-column: auto; min-height: 270px; } .impact-banner { grid-template-columns: 1fr; padding: 25px; } .about-card { grid-template-columns: 1fr; padding: 25px; } .about-avatar { width: 76px; height: 76px; } .faq-section { padding: 60px 0; } .footer-inner { align-items: flex-start; flex-direction: column; } .footer-links { flex-wrap: wrap; } .modal-card { padding: 27px 20px; } }
+    @media (max-width: 850px) { .hero-grid { grid-template-columns: 1fr; gap: 22px; } .hero { padding-top: 75px; } .hero-art { min-height: 340px; } .support-grid { grid-template-columns: 1fr 1fr; } .faq-layout { grid-template-columns: 1fr; gap: 28px; } }
+    @media (max-width: 600px) { .container { width: min(100% - 34px,1120px); } .topbar { height: 62px; } .brand { font-size: 15px; } .brand img { width: 32px; height: 32px; } .nav-actions { gap: 13px; font-size: 12px; } .nav-actions a:first-child { display: none; } .nav-cta { padding: 9px 13px; } .hero { padding: 65px 0 55px; } h1 { font-size: clamp(46px,13vw,65px); } .hero-copy { font-size: 16px; } .hero-actions { align-items: stretch; flex-direction: column; } .hero-actions .btn { width: 100%; } .hero-art { min-height: 295px; } .art-card { padding: 23px; } .art-glow { width: 260px; height: 260px; } .tabs-wrap { top: 62px; padding: 11px 12px; } .tab { min-width: 0; padding: 9px 19px; } .section { padding: 62px 0; } .support-grid,.impact-grid { grid-template-columns: 1fr; } .support-card { grid-column: auto; min-height: 270px; } .impact-banner { grid-template-columns: 1fr; padding: 25px; } .about-card { grid-template-columns: 1fr; padding: 25px; } .about-avatar { width: 76px; height: 76px; } .faq-section { padding: 60px 0; } .footer-inner { align-items: flex-start; flex-direction: column; } .footer-links { flex-wrap: wrap; } .modal-card { padding: 27px 20px; } }
   </style>
 </head>
 <body>
@@ -179,11 +178,11 @@
           </div>
           <div class="creator-line"><img src="https://github.com/kundarwork-debug.png" alt=""><span>Made with curiosity by <strong>Prasad Kundar</strong></span></div>
         </div>
-        <div class="hero-art reveal" aria-label="Coffee, pizza and support illustration">
+        <div class="hero-art reveal" aria-label="Coffee and support illustration">
           <div class="art-glow"></div>
           <div class="art-card">
             <div class="art-top"><span>A little goes a long way</span><span class="art-stars">✳ ✦</span></div>
-            <div class="art-icons"><div class="art-icon" aria-hidden="true">☕</div><div class="art-icon" aria-hidden="true">🍕</div><div class="art-icon" aria-hidden="true">♡</div></div>
+            <div class="art-icons"><div class="art-icon" aria-hidden="true">☕</div><div class="art-icon" aria-hidden="true">♡</div><div class="art-icon" aria-hidden="true">✦</div></div>
             <h2>Thanks for being here.</h2>
             <p>Your kindness helps make room for more ideas, experiments, and things worth sharing.</p>
             <div class="art-foot"><span>Made with curiosity</span><strong>kundarwork.</strong></div>
@@ -215,13 +214,6 @@
               <h3>Buy me a coffee</h3>
               <p>A little caffeine goes a long way. Help fuel the next idea, late-night sketch, or happy accident.</p>
               <a class="card-action" href="https://buymeacoffee.com/kundarwork" target="_blank" rel="noopener noreferrer">Treat me to a coffee ↗</a>
-            </article>
-            <article class="support-card reveal">
-              <div class="support-icon" aria-hidden="true">🍕</div>
-              <span class="card-label">The extra-cheesy kind</span>
-              <h3>Buy me a pizza</h3>
-              <p>For the days when a good slice sounds just right. Consider it creative fuel, extra cheese included.</p>
-              <a class="card-action" href="https://bondin.io/kundarwork/support" target="_blank" rel="noopener noreferrer">Send a pizza ↗</a>
             </article>
             <article class="support-card reveal">
               <div class="support-icon" aria-hidden="true">₹</div>
